@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Root>
+  <DX11>
+    <StructureAddress>291ABF0</StructureAddress>
+    <ZoomCurrent>124</ZoomCurrent>
+    <ZoomMax>12c</ZoomMax>
+    <FovCurrent>130</FovCurrent>
+    <FovMax>138</FovMax>
+  </DX11>
+  <LastUpdate>2024-07-06 - patch 7.0.1</LastUpdate>
+</Root>
